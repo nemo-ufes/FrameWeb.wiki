@@ -10,7 +10,7 @@ diretamente aspectos característicos dos frameworks utilizados comumente na
 construção de WISs;
 - O uso de métodos que se adequam diretamente à arquitetura de software adotada
 promove uma agilidade maior ao processo, característica que é bastante desejada na
-maioria dos projetos Web (PRESSMAN, 2005).
+maioria dos projetos Web.
 
 Em linhas gerais, FrameWeb assume que determinados tipos de frameworks serão
 utilizados durante a construção da aplicação, define uma arquitetura básica para o WIS e
