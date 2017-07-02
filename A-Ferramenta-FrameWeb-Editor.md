@@ -20,7 +20,7 @@ http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 
 - Neste ambiente, repita o passo Import > "Existing Projects into Workspace" e importe agora a pasta br.ufes.inf.nemo.FrameWeb_Martins2015.design e o ambiente já estará pronto para a criação dos modelos FrameWeb
 
-- Para criar um novo arquivo FrameWeb clique com o botão direito do Mouse no Project Explorer e selecione New>Other>"FrameWeb Model" e escolha a opção Project no campo "Model Object" para a criação de um novo modelo FrameWeb
+- Para criar um novo arquivo FrameWeb clique com o botão direito do Mouse no Project Explorer, selecione New>Modeling Project e no projeto selecione New>Other>"FrameWeb Model" e escolha a opção "Project" no campo "Model Object" para a criação de um novo modelo FrameWeb
 
 - Para utilizar o editor gráfico e começar a desenvolver o modelo, clique com o botão direito no Projeto e em "ViewPoints Selection" selecione o FrameWebViewpoint, assim, ao clicar com o botão direito no Projeto FrameWeb que criou no passo anterior poderá selecionar a opção "New Representation", que irá criar uma representação gráfica para aquele modelo. Agora basta utilizar os componentes no painel direito para a criação dos novos elementos e o painel de propriedades na parte inferior para edição de suas respectivas propriedades.
 
