@@ -13,13 +13,13 @@ http://ap.imagensbrasil.org/image/8bflRv
 
 **Instalação dos meta-modelos e da ferramenta**
 - Após os passos anteriores, é hora de instalar os meta-modelos da linguagem FrameWeb, fazendo o download dos arquivos deste repositório, e importando no Obeo Designer através da opção Import > "Existing Projects into Workspace", deverão ser importadas as seguintes pastas:
-   - br.ufes.inf.nemo.FrameWeb_Martins2015.edit
-   - br.ufes.inf.nemo.FrameWeb_Martins2015.editor
-   - br.ufes.inf.nemo.FrameWeb_Martins2015.model
+   - Core/br.ufes.inf.nemo.FrameWeb_Martins2015.edit
+   - Core/br.ufes.inf.nemo.FrameWeb_Martins2015.editor
+   - Core/br.ufes.inf.nemo.FrameWeb_Martins2015.model
 
 - Para a instalação e utilização da ferramenta tendo como base estes meta-modelos, clique com o botão direito no projeto br.ufes.inf.nemo.FrameWeb_Martins2015.editor e selecione "Run As">"Eclipse Application"
 
-- Neste ambiente, repita o passo Import > "Existing Projects into Workspace" e importe agora a pasta br.ufes.inf.nemo.FrameWeb_Martins2015.design e os projetos existentes que deseja trabalhar.
+- Neste ambiente, repita o passo Import > "Existing Projects into Workspace" e importe agora a pasta Core/br.ufes.inf.nemo.FrameWeb_Martins2015.design e os projetos existentes que deseja trabalhar.
 
 - Para criar um novo arquivo FrameWeb clique com o botão direito do Mouse no Project Explorer, selecione New>Modeling Project e no projeto selecione New>Other>"FrameWeb Model" e escolha a opção "Project" no campo "Model Object" para a criação de um novo modelo FrameWeb.
 
