@@ -10,7 +10,6 @@ https://www.obeodesigner.com/en/download
 
 - Com o Obeo Designer instalado e iniciado acesse: Help>"Install New Software" e busque/selecione os componentes UML, como mostrado na figura abaixo.
 http://ap.imagensbrasil.org/image/8bflRv
-![UML Installation](http://ap.imagensbrasil.org/image/8bflRv)
 
 **Instalação dos meta-modelos e da ferramenta**
 - Após os passos anteriores, é hora de instalar os meta-modelos da linguagem FrameWeb, fazendo o download dos arquivos deste repositório, e importando no Obeo Designer através da opção Import > "Existing Projects into Workspace", deverão ser importadas as seguintes pastas:
