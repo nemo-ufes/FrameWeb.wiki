@@ -25,3 +25,6 @@ http://ap.imagensbrasil.org/image/8bflRv
 
 - Para utilizar o editor gráfico e começar a desenvolver o modelo, clique com o botão direito no Projeto e em "ViewPoints Selection" selecione o FrameWebViewpoint, assim, ao clicar com o botão direito no Projeto FrameWeb que criou no passo anterior poderá selecionar a opção "New Representation", que irá criar uma representação gráfica para aquele modelo. Agora basta utilizar os componentes no painel direito para a criação dos novos elementos e o painel de propriedades na parte inferior para edição de suas respectivas propriedades.
 
+- Para a utilização das classes e propriedades específicas de determinado _framework_, basta baixar o arquivo de definição de framework contido no diretório "1. Frameworks" deste repositório e adicioná-lo ao seu projeto.
+
+IMPORTANTE! Existe atualmente um BUG que faz com que seu projeto não seja reconhecido pelo Sirius ao abrir o workspace, desta forma, sempre que iniciar a ferramenta é necessário fechar o projeto em questão e abri-lo novamente.
