@@ -1,0 +1,19 @@
+## **Sobre a Ferramenta**
+FrameWeb Editor é uma ferramenta CASE(Computer-Aided Software Engineering) para o método FrameWeb, que provê uma interface gráfica para a construção dos principais modelos especificados pela linguagem, além de prover verificações à nível de modelo e outras funcionalidades comumente utilizadas em ferramentas de modelagem.
+
+## **Instruções de Instalação**
+A ferramenta foi construída utilizando-se o plugin Sirius, da Plataforma Eclipse, portanto para utilização e edição da própria ferramenta, é necessário configurar o ambiente eclipse, instalando os componentes necessários.
+
+**Preparação do Ambiente**
+- O primeiro passo é instalar o Eclipse Java EE. Para garantir que tudo funcione adequadamente. É necessário que a versão do Eclipse seja 4.x ou superior.
+https://www.eclipse.org/downloads/packages/
+
+- No menu superior da IDE, vá até a opção Help > "Eclipse Marketplace" e no campo "Find" procure por "Sirius" e instale a versão 5.0 ou superior
+
+- No menu superior da IDE, vá até a opção Help > "Install New Software" e no campo "Work with" digite a URL abaixo e tecle Enter. Marque todas as opções e avance com o processo de instalação. (Obs: caso não apareça nenhuma opção, tente desmarcar a caixa de seleção "Group items by category").
+http://dev.nemo.inf.ufes.br/framewebeditor/
+
+- Crie um projeto Web e clique com o botão direito sobre o projeto criado e selecione a opção "properties". Nas propriedades do projeto, selecione a opção "Project facets", marque a caixa de seleção "FrameWeb Editor" e aguarde até o fim da instalação. (Obs: caso não exista nenhuma opção disponível em "Project facets", clique em "Convert to faceted form").
+
+**Frameworks**
+- Para a utilização das classes e propriedades específicas de determinado _framework_, basta baixar o arquivo de definição de framework contido no diretório "frameworks" na raiz deste repositório e adicioná-lo ao seu projeto.
