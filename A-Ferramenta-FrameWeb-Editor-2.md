@@ -6,8 +6,7 @@ A ferramenta foi construída utilizando-se o plugin Sirius, da Plataforma Eclips
 
 **Preparação do Ambiente**
 - O primeiro passo é instalar o "Eclipse Java EE" ou o "Spring Tool Suite" para garantir que tudo funcione adequadamente. É necessário que a versão do Eclipse seja 4.x ou superior.
-https://www.eclipse.org/downloads/packages/
-https://spring.io/tools
+https://www.eclipse.org/downloads/packages/ ou https://spring.io/tools
 
 - No menu superior da IDE, vá até a opção Help > "Eclipse Marketplace" e no campo "Find" procure por "Sirius" e instale a versão 5.0 ou superior
 
@@ -18,3 +17,6 @@ http://dev.nemo.inf.ufes.br/framewebeditor/
 
 **Frameworks**
 - Para a utilização das classes e propriedades específicas de determinado _framework_, basta baixar o arquivo de definição de framework contido no diretório "frameworks" na raiz deste repositório e adicioná-lo ao seu projeto.
+
+**Linguagens**
+- Para a utilização de uma determinada _linguagem_, basta baixar o arquivo de definição de linguagem contido no diretório "languages" na raiz deste repositório e adicioná-lo ao seu projeto.
