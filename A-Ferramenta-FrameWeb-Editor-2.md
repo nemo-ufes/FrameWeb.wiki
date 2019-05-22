@@ -5,8 +5,9 @@ FrameWeb Editor é uma ferramenta CASE(Computer-Aided Software Engineering) para
 A ferramenta foi construída utilizando-se o plugin Sirius, da Plataforma Eclipse, portanto para utilização e edição da própria ferramenta, é necessário configurar o ambiente eclipse, instalando os componentes necessários.
 
 **Preparação do Ambiente**
-- O primeiro passo é instalar o Eclipse Java EE. Para garantir que tudo funcione adequadamente. É necessário que a versão do Eclipse seja 4.x ou superior.
+- O primeiro passo é instalar o "Eclipse Java EE" ou o "Spring Tool Suite" para garantir que tudo funcione adequadamente. É necessário que a versão do Eclipse seja 4.x ou superior.
 https://www.eclipse.org/downloads/packages/
+https://spring.io/tools
 
 - No menu superior da IDE, vá até a opção Help > "Eclipse Marketplace" e no campo "Find" procure por "Sirius" e instale a versão 5.0 ou superior
 
