@@ -15,6 +15,8 @@ http://dev.nemo.inf.ufes.br/framewebeditor/
 
 - Crie um projeto Web e clique com o botão direito sobre o projeto criado e selecione a opção "properties". Nas propriedades do projeto, selecione a opção "Project facets", marque a caixa de seleção "FrameWeb Editor" e aguarde até o fim da instalação. (Obs: caso não exista nenhuma opção disponível em "Project facets", clique em "Convert to faceted form").
 
+- Para utilizar o editor gráfico e começar a desenvolver o modelo é necessário apenas mais um passo, clique com o botão direito no arquivo "Model.frameweb > Project" e selecione a opção "New Representation", que irá criar uma representação gráfica para aquele modelo. Agora basta utilizar os componentes no painel direito para a criação dos novos elementos e o painel de propriedades na parte inferior para edição de suas respectivas propriedades.
+
 **Frameworks**
 - Para a utilização das classes e propriedades específicas de determinado _framework_, basta baixar o arquivo de definição de framework contido no diretório "frameworks" na raiz deste repositório e adicioná-lo ao seu projeto.
 
