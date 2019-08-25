@@ -13,9 +13,14 @@ https://www.eclipse.org/downloads/packages/ ou https://spring.io/tools
 - No menu superior da IDE, vá até a opção Help > "Install New Software" e no campo "Work with" digite a URL abaixo e tecle Enter. Marque todas as opções e avance com o processo de instalação. (Obs: caso não apareça nenhuma opção, tente desmarcar a caixa de seleção "Group items by category").
 http://dev.nemo.inf.ufes.br/framewebeditor/
 
-- Crie um projeto Web e clique com o botão direito sobre o projeto criado e selecione a opção "properties". Nas propriedades do projeto, selecione a opção "Project facets", marque a caixa de seleção "FrameWeb Editor" e aguarde até o fim da instalação. (Obs: caso não exista nenhuma opção disponível em "Project facets", clique em "Convert to faceted form").
+- Baixe e extraia o arquivo "exemplos/base.spring.jsf.project" no repositório para utilizar um projeto com os frameworks Spring Boot e JSF já integrados ou crie um projeto Web e configure-o como desejar, clique com o botão direito sobre o projeto criado e selecione a opção "properties". Nas propriedades do projeto, selecione a opção "Project facets", marque a caixa de seleção "FrameWeb Editor" e aguarde até o fim da instalação. (Obs: caso não exista nenhuma opção disponível em "Project facets", clique em "Convert to faceted form").
 
-- Para utilizar o editor gráfico e começar a desenvolver o modelo é necessário apenas mais um passo, clique com o botão direito no arquivo "Model.frameweb > Project" e selecione a opção "New Representation", que irá criar uma representação gráfica para aquele modelo. Agora basta utilizar os componentes no painel direito para a criação dos novos elementos e o painel de propriedades na parte inferior para edição de suas respectivas propriedades.
+## **Instruções de Uso**
+- Para utilizar o editor gráfico e começar a desenvolver o modelo é necessário apenas mais um passo, clique com o botão direito no arquivo "Model.frameweb > Project" e selecione a opção "New Representation", que irá criar uma representação gráfica para aquele modelo.
+
+- Utilize o elemento "FrameWebConfiguration" presente no modelo gerado para configurar os diretórios dos templates e extensões dos arquivos. Para efetivamente modelar, basta utilizar os componentes no painel direito para a criação dos novos elementos e o painel de propriedades na parte inferior para edição de suas respectivas propriedades.
+
+- Para gerar código, clique com o botão direito sobre o plano em branco do modelo principal e selecione a opção "Generate Source Code", aguarde todos os arquivo serem gerados em seus respectivos diretórios. 
 
 **Frameworks**
 - Para a utilização das classes e propriedades específicas de determinado _framework_, basta baixar o arquivo de definição de framework contido no diretório "frameworks" na raiz deste repositório e adicioná-lo ao seu projeto.
