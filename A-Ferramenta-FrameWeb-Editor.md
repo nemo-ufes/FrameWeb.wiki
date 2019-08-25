@@ -20,7 +20,7 @@ http://dev.nemo.inf.ufes.br/framewebeditor/
 
 - Utilize o elemento "FrameWebConfiguration" presente no modelo gerado para configurar os diretórios dos templates e extensões dos arquivos. Para efetivamente modelar, basta utilizar os componentes no painel direito para a criação dos novos elementos e o painel de propriedades na parte inferior para edição de suas respectivas propriedades.
 
-- Para gerar código, clique com o botão direito sobre o plano em branco do modelo principal e selecione a opção "Generate Source Code", aguarde todos os arquivo serem gerados em seus respectivos diretórios. 
+- Para gerar código, clique com o botão direito sobre o plano em branco do modelo principal e selecione a opção "Generate Source Code", aguarde todos os arquivo serem gerados em seus respectivos diretórios. Utilize a _feature_ Organize Imports presente no Eclipse para importar os pacotes em falta ou os faça manualmente. Recomenda-se também que utilize a _feature_ Format para que o código fique visualmente agradável.
 
 **Frameworks**
 - Para a utilização das classes e propriedades específicas de determinado _framework_, basta baixar o arquivo de definição de framework contido no diretório "frameworks" na raiz deste repositório e adicioná-lo ao seu projeto.
