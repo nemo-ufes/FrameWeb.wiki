@@ -40,5 +40,5 @@ To install FrameWeb Tools, follow these steps:
 
 ![Installing FrameWeb Tools from the FrameWeb Eclipse Update Site.](https://raw.github.com/wiki/nemo-ufes/FrameWeb/images/tutorial-eclipse-install-frameweb-plugins.png)
 
-[Next: create a new Web project](ToolsTutorial02)
+[Next: using the editor](ToolsTutorial02)
 
