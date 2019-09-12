@@ -46,7 +46,7 @@ The FrameWeb Tools use templates for code generation (which we will see in the n
 4. Then, look for the _frameworks_ folder and copy the _jbutler_ folder to the _frameweb_ folder in your project;
 5. The FrameWeb Tools should load the templates automatically.
 
-The _jbutler_ template contains tags and templates to be used with a [JButler](https://github.com/dwws-ufes/jbutler) project, considering the Java EE standards JSF, CDI, EJB and JPA, the visual components library [PrimeFaces](https://www.primefaces.org) and [AdminFaces](https://adminfaces.github.io/site/) theme.
+The _jbutler_ files contain tags and templates to be used with a [JButler](https://github.com/dwws-ufes/jbutler) project, considering the Java EE standards JSF, CDI, EJB and JPA, the visual components library [PrimeFaces](https://www.primefaces.org) and [AdminFaces](https://adminfaces.github.io/site/) theme.
 
 
 ### Create your models
@@ -57,7 +57,7 @@ We're all set to create some FrameWeb models now. Currently, to open the FrameWe
 2. Using the gray triangle, expand the _Model.frameweb_ file from the _oldenburg_ project;
 3. Right-click the _Project_ element and click on _New Representation > new FrameWeb Project_ menu;
 4. Give a name to your project (or keep the default value) and click _OK_;
-5. The FrameWeb Editor will open, showing all the templates that have already been loaded (_Java_ and _JButler_ templates), as well as the _FrameWeb Configuration_. The figure below shows an example of a newly created project open in the FrameWeb Editor (boxes have beem moved closer together);
+5. The FrameWeb Editor will open, showing all the templates that have already been loaded (_Java_ and _JButler_ templates), as well as the _FrameWeb Configuration_. The figure below shows an example of a newly created project open in the FrameWeb Editor (boxes have been moved closer together);
 6. To create a given model, click on the type of model at the palette at the right-hand side of the editor and click on an empty space of the editor. Then, double click the package that is automatically added there and click _OK_.
 
 ![The FrameWeb Editor opened, showing an overview of the project once it has just been created.](https://raw.github.com/wiki/nemo-ufes/FrameWeb/images/tutorial-eclipse-frameweb-editor-overview.png)
