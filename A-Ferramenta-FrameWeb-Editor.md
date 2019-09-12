@@ -11,7 +11,7 @@ https://www.eclipse.org/downloads/packages/ ou https://spring.io/tools
 - No menu superior da IDE, vá até a opção Help > "Eclipse Marketplace" e no campo "Find" procure por "Sirius" e instale a versão 5.0 ou superior
 
 - No menu superior da IDE, vá até a opção Help > "Install New Software" e no campo "Work with" digite a URL abaixo e tecle Enter. Marque todas as opções e avance com o processo de instalação. (Obs: caso não apareça nenhuma opção, tente desmarcar a caixa de seleção "Group items by category").
-http://dev.nemo.inf.ufes.br/framewebeditor/
+http://dev.nemo.inf.ufes.br/framewebplugin/
 
 - Baixe e extraia o arquivo "examples/base.spring.jsf.project.zip" no repositório para utilizar um projeto com os frameworks Spring Boot e JSF já integrados (utilizado como base para desenvolver o projeto de prova de conceito no Webmedia WFA) ou crie um projeto Web e configure-o como desejar, clique com o botão direito sobre o projeto criado e selecione a opção "properties". Nas propriedades do projeto, selecione a opção "Project facets", marque a caixa de seleção "FrameWeb Editor" e aguarde até o fim da instalação. (Obs: caso não exista nenhuma opção disponível em "Project facets", clique em "Convert to faceted form").
 
