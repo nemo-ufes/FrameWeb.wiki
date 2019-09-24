@@ -36,9 +36,9 @@ At this point, there might be a problem: the _FrameWeb Editor_ facet does not sh
 If everything went well, you should see two new files in your project: _Configuration.frameweb_ and _Model.frameweb_.
 
 
-### Import the Templates
+### Import the Architecture Definition Files
 
-The FrameWeb Tools use templates for code generation (which we will see in the next step). Such templates also define primitive types and classes from the API of your programming language of choice (e.g., Java has `int`, `double`, `String`, etc.) to be used as types of attributes in different models, as well as tags from your visual component library of choice (e.g., PrimeFaces has `dataTable`, `inputText`, `password`, etc.). Hence, we need to import these template files into our project. Here is how this is currently done:
+The FrameWeb Tools use a set of files that define the architecture of the project being modeled, including the definition of primitive types and classes from the API of your programming language of choice (e.g., Java has `int`, `double`, `String`, etc.) to be used as types of attributes in different models; tags from your visual component library of choice (e.g., PrimeFaces has `dataTable`, `inputText`, `password`, etc.); and templates for code generation (which we will see in the next step). Hence, we need to import these architecture definition files into our project. Here is how this is currently done:
 
 1. As a suggestion to keep things organized, create a folder called _frameweb_ in the _oldenburg_ project;
 2. Visit the [nemo-ufes/FrameWeb](https://github.com/nemo-ufes/FrameWeb) source code repository and clone or download it;
@@ -76,7 +76,9 @@ The figure below shows the Entity Model for our simple example:
 
 ![FrameWeb Entity Model for our simple example.](https://raw.github.com/wiki/nemo-ufes/FrameWeb/images/tutorial-frameweb-entity-model.png)
 
-Next, we create and open a Persistence Model. In this model, we create a _Persistence Package_ `br.ufes.informatica.oldenburg.core.persistence` and, inside it, a _DAO Interface_ `AuthorDAO` and a _DAO Class_ `AuthorJPADAO` that realizes the interface. Our DAO should have a single method that retrieves an author given their e-mail in order to check if an author has already been registered under that e-mail. To add parameters to the method, double click it and a method editor will open. Use the palette to add parameters, the _Properties_ view to set their name and type, then save and close to see it in the Persistence Model using the UML syntax. Also, return types are set using the _Method Type_ property, **not** the _Type_ property.
+Next, we create and open a Persistence Model. In this model, we create a _Persistence Package_ `br.ufes.informatica.oldenburg.core.persistence` and, inside it, a _DAO Interface_ `AuthorDAO` and a _DAO Class_ `AuthorDAOJPA` that realizes the interface. Our DAO should have a single method that retrieves an author given their e-mail in order to check if an author has already been registered under that e-mail. To add parameters to the method, double click it and a method editor will open. Use the palette to add parameters, the _Properties_ view to set their name and type, then save and close to see it in the Persistence Model using the UML syntax. Also, return types are set using the _Method Type_ property, **not** the _Type_ property.
+
+**Naming convention note:** JButler templates expect all DAO interfaces to have the `DAO` suffix (e.g., `AuthorDAO`) and all implementations to have the same name of their realized interfaces, plus a `JPA` suffix (e.g., `AuthorDAOJPA`). Code generation will work better if you follow this naming convention.
 
 When using JButler, DAO interfaces implicitly inherit from `BaseDAO` and implementations from `BaseJPADAO`. The figure below shows the result for the Persistence Model.
 
@@ -93,6 +95,8 @@ Then we mode on to the Navigation Model, creating a _View Package_ `/core/regist
 * To connect a page or form to a controller, use _Front Controller Dependency_ and select one of the methods from the controller in the the _Method_ property;
 * To connect a controller to a page, use the _Result Dependency_ and select one of the methods from the controller in the the _Result Method_ property. Further, click on the _Result Constraints_ section and set the result and AJAX constraints if applicable.
 
+**Naming convention note:** JButler templates expect all controller classes to have the `Controller` suffix (e.g., `RegistrationController`). Code generation will work better if you follow this naming convention.
+
 The figure below shows the result for the Navigation Model.
 
 ![FrameWeb Navigation Model for our simple example.](https://raw.github.com/wiki/nemo-ufes/FrameWeb/images/tutorial-frameweb-navigation-model.png)
@@ -100,6 +104,15 @@ The figure below shows the result for the Navigation Model.
 Finally, we create an Application Model, which will already display our controller class and package and our DAO class and its package. We create an _Application Package_ `br.ufes.informatica.oldenburg.core.application`, with a _Service Interface_ `RegistrationService` and a _Service Class_ `RegistrationServiceBean` that realizes the interface. Using a _ServiceControllerAssociation_ we connect our controller to the service interface. Then, using a _DAOServiceAssociation_ we connect our service class with out DAO. Finally we add a method to the service class, the same way we did in other models before. The figure below shows the result for the Application Model.
 
 ![FrameWeb Application Model for our simple example.](https://raw.github.com/wiki/nemo-ufes/FrameWeb/images/tutorial-frameweb-application-model.png)
+
+**Naming convention note:** JButler templates expect all service implementations to have the same name of their realized interfaces, plus a `Bean` or a `Impl` suffix (e.g., `RegistrationServiceBean`). Code generation will work better if you follow this naming convention.
+
+
+### In case of problems...
+
+In case the model was not able to be built the way you expected, you could create a new issue in [FrameWeb's issue tracker](https://github.com/nemo-ufes/FrameWeb/issues) so we could try to fix it in the next version of the FrameWeb Tools. Please describe the issue (in English or Portuguese) as detailed as possible so we can try to reproduce it and then develop a fix, if applicable.
+
+Try to evaluate, however, if the issue you are facing is due to the fact that you are designing a system to an architecture that is not currently supported by FrameWeb Tools. For more information about this, see the [part 4 of the tutorial](ToolsTutorial04).
 
 [Next: generating code](ToolsTutorial03)
 
