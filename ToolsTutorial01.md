@@ -10,7 +10,7 @@ In this part of the tutorial, we will develop the base system on top of which we
 
 First, you should follow the instructions in the [JButler wiki](https://github.com/dwws-ufes/jbutler/wiki/Tutorial00) and develop the Oldenburg WIS at least up until the end of [step 3 (internationalize the application)](https://github.com/dwws-ufes/jbutler/wiki/Tutorial03).
 
-If you don't want to go through all those steps, you should create your own Eclipse project for a WIS that uses [JPA](https://docs.oracle.com/javaee/6/tutorial/doc/bnbpz.html) [CDI](https://docs.oracle.com/javaee/6/tutorial/doc/gjbnr.html), [EJB](https://docs.oracle.com/javaee/6/tutorial/doc/bnblr.html), [JSF](https://docs.oracle.com/javaee/6/tutorial/doc/bnaph.html) and [PrimeFaces](https://www.primefaces.org/#primefaces). I also recommend using [AdminFaces' Admin Template](https://github.com/adminfaces/admin-template). Further, you will need the [Eclipse IDE for Java EE Developers, version 2019-06](http://www.eclipse.org/downloads/) to install FrameWeb Tools and all the other tools mentioned in the [JButler wiki](https://github.com/dwws-ufes/jbutler/wiki/Tutorial00) if you intend to deploy the generated code.
+If you don't want to go through all those steps, you should create your own Eclipse project for a WIS that uses [JPA](https://docs.oracle.com/javaee/6/tutorial/doc/bnbpz.html) [CDI](https://docs.oracle.com/javaee/6/tutorial/doc/gjbnr.html), [EJB](https://docs.oracle.com/javaee/6/tutorial/doc/bnblr.html), [JSF](https://docs.oracle.com/javaee/6/tutorial/doc/bnaph.html) and [PrimeFaces](https://www.primefaces.org/). I also recommend using [AdminFaces' Admin Template](https://github.com/adminfaces/admin-template). Alternatively, you could try to use the [Oldenburg code](https://github.com/dwws-ufes/jbutler/tree/main/tutorial/oldenburg) that is available at the [JButler repository](https://github.com/dwws-ufes/jbutler/). However, you will need the [Eclipse IDE for Enterprise Java Developers](http://www.eclipse.org/downloads/) to install FrameWeb Tools and all the other tools mentioned in the [JButler wiki](https://github.com/dwws-ufes/jbutler/wiki/Tutorial00) if you intend to deploy the generated code.
 
 
 ### Install Sirius
@@ -20,9 +20,11 @@ The FrameWeb Editor is based on [Eclipse Sirius](https://www.eclipse.org/sirius/
 1. Open Eclipse;
 2. Click on the menu _Help > Eclipse Marketplace..._;
 3. In the _Find:_ field, type `Sirius` and click _Go_;
-4. Locate _Sirius 6.2_ (or a more recent version) and click _Install_, then _Confirm_;
+4. Locate _Sirius 6.4_ (or a more recent version) and click _Install_, then _Confirm_;
 5. Select _I accept the terms of the license agreements_ and click _Finish_;
 6. After the installation, restart Eclipse.
+
+If Eclipse complains that the _samples_ feature of Sirius is not available, uncheck that item from the list of things to install and try to install everything else.
 
 
 

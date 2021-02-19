@@ -29,7 +29,6 @@ The code generator produces code that might not be well formatted and might be m
 
 Unfortunately, the current version of the code generator (at the time of this writing) has a few issues (that are in our plans to fix), namely:
 
-* It generates all web pages at the root of the _View Path_ (in our case, _Deployed Resources/webapp_ which is a shortcut to _src/main/webapp_). If you have multiple navigation models with pages with the same name, I suggest you add prefixes to them in order to avoid collision;
 * It currently doesn't take into consideration pre-existing code, which means that if you generate code, edit it and then generate again, the second code generation will overwrite your edits;
 * The naming conventions suggested by JButler's templates are due to the code generator not being able to properly read the structure of the UML models (e.g., it should read which interface a service class is implementing instead of guessing it through its name -- `RegistrationServiceBean` -> `RegistrationService`);
 * The editor doesn't support generics, so methods that are supposed to receive as parameters or return a collection of some domain class (e.g., `List<Author>`) will be modeled as returning an un-typed collection (e.g., `List`) and, therefore, code will also be generated without the specific type of each collection.
